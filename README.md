@@ -34,14 +34,3 @@ If a new version doesn't start: beside `wawa.exe` there is `wawa.exe.old`, the v
 
 There are no accounts at wawa, no ads and no statistics.
 
-## Source code
-
-wawa is free software under the GNU General Public License, version 3: you may use, share and change it, and pass it on under the same licence. It comes with no warranty. The source code of each version is beside it on the [releases page](https://github.com/ficcc/wawa-app/releases), as `wawa-<version>-source.zip`. The licences of what is built in are in `LICENCES.txt`.
-
-To build it you need [Rust](https://rustup.rs) 1.95 or newer with the C++ build tools of Visual Studio:
-
-```
-cargo build --release --locked
-```
-
-The program is then `target\release\wawa.exe`. The versions on the releases page are built with `RUSTFLAGS=-C target-feature=+crt-static`.
